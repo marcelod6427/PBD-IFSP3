@@ -85,9 +85,6 @@ def page_not_found(error):
     return render_template('404.html'), 404
 
 
-if __name__ == '__main__':
-    app.run(debug=True)
-
 @app.route("/list")
 def lista():
     url = 'https://jsonplaceholder.typicode.com/todos'
@@ -100,3 +97,7 @@ def lista():
 @app.route('/usuarios-json')
 def usuarios_json():
     return usuarios
+
+
+if __name__ == '__main__':
+    app.run(debug=True)
